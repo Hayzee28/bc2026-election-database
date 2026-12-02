@@ -1198,5 +1198,25 @@
     "reconstructed": false,
     "provenance": "validated_updater",
     "auditIndex": 59
+  },
+  {
+    "snapshotId": "7b5415af6050d996e7633fb29a67b7ca49a7c08faa3dd58691cb44e0f89394fa",
+    "firstObservedAtUtc": "2026-12-02T10:52:38Z",
+    "sourceUrl": "https://elections.bc.ca/docs/lecfa/Registered-Candidates-LEGE-2026-10-17.pdf",
+    "sourceSha256": "7b5415af6050d996e7633fb29a67b7ca49a7c08faa3dd58691cb44e0f89394fa",
+    "sourceSha256Prefix": null,
+    "previousSourceSha256": "d13e7e9d3cd5b19b4cf0fbe2835ea361d412caad46ca0e967f5e46a905819e3f",
+    "currentSourceHash": "7b5415af6050d996e7633fb29a67b7ca49a7c08faa3dd58691cb44e0f89394fa",
+    "previousSourceHash": "d13e7e9d3cd5b19b4cf0fbe2835ea361d412caad46ca0e967f5e46a905819e3f",
+    "pageCount": 198,
+    "candidateCount": 3548,
+    "jurisdictionCount": 251,
+    "additions": 0,
+    "removals": 0,
+    "statusChanges": 0,
+    "fieldChanges": 0,
+    "reconstructed": false,
+    "provenance": "validated_updater",
+    "auditIndex": 60
   }
 ]
