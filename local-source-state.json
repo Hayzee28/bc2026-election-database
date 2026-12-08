@@ -1,10 +1,10 @@
 {
   "Richmond": {
-    "checkedAtUtc": "2026-12-06T21:30:10Z",
+    "checkedAtUtc": "2026-12-08T03:11:34Z",
     "sourceUrl": "https://www.richmond.ca/city-hall/elections/candidateslist.htm",
-    "sourceHash": "1c2ce5526f8b916e2b3dfbb26c58646503feccd6216b7d671569d14e37c54c9a",
+    "sourceHash": "97d8cd5a398c12179751238be38b363c7ba876da388d3ac9c17330e996a1c25c",
     "sourceType": "HTML",
-    "sourceChanged": false,
+    "sourceChanged": true,
     "candidateNames": [
       "Adam Dobrer",
       "Adil Awan",
