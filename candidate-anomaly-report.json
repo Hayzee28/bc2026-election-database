@@ -48540,6 +48540,13 @@
         "candidateChanges": 0,
         "jurisdictionsAffected": 0,
         "jurisdictions": []
+      },
+      {
+        "atUtc": "2026-12-09T20:57:14Z",
+        "sourceHash": "f7d096c4f7b602cb6d6b9fb6a6c6c5d6fcdafa4251d2323c1b87f73751db0823",
+        "candidateChanges": 0,
+        "jurisdictionsAffected": 0,
+        "jurisdictions": []
       }
     ],
     "milestones": [
