@@ -10290,5 +10290,46 @@
     "removed": [],
     "statusChanges": [],
     "modified": []
+  },
+  {
+    "observedAtUtc": "2026-12-11T03:26:53Z",
+    "sourceUrl": "https://elections.bc.ca/docs/lecfa/Registered-Candidates-LEGE-2026-10-17.pdf",
+    "sourceChanged": true,
+    "sourceSha256": "e8a172bc9ede2aec17b2d6358bc85d10420a9c002d6b979ed49f295972310168",
+    "previousSourceSha256": "f7d096c4f7b602cb6d6b9fb6a6c6c5d6fcdafa4251d2323c1b87f73751db0823",
+    "pageCount": 198,
+    "jurisdictionCount": 251,
+    "previousCandidateCount": 3548,
+    "candidateCount": 3551,
+    "netCandidateDelta": 3,
+    "added": [
+      {
+        "jurisdiction": "Powell River",
+        "office": "Councillor",
+        "candidate": "Earl Almeida",
+        "affiliation": "",
+        "financialAgent": "Earl Almeida",
+        "sourcePage": 131
+      },
+      {
+        "jurisdiction": "Rossland",
+        "office": "Councillor",
+        "candidate": "Andy Morel",
+        "affiliation": "",
+        "financialAgent": "Andy Morel",
+        "sourcePage": 148
+      },
+      {
+        "jurisdiction": "Vancouver Island North School District",
+        "office": "Board of Education Trustee",
+        "candidate": "Jeff Field",
+        "affiliation": "",
+        "financialAgent": "Jeff Field",
+        "sourcePage": 184
+      }
+    ],
+    "removed": [],
+    "statusChanges": [],
+    "modified": []
   }
 ]

@@ -1,6 +1,6 @@
 # Candidate change observations
 
-Generated from 68 observed/reconstructed source revisions. Times are UTC.
+Generated from 69 observed/reconstructed source revisions. Times are UTC.
 Historical Git backfill is marked reconstructed; missing earlier source states are unknown.
 
 ## Snapshot history
@@ -75,6 +75,7 @@ Historical Git backfill is marked reconstructed; missing earlier source states a
 | 2026-12-07T21:53:17Z | 3548 | 251 | 0 | 0 | 0 | 0 | a1aeebb13f64eed71f7dc69104556eeea0e8e3d8150e8b3b891eb2186a488445 |
 | 2026-12-08T20:26:24Z | 3548 | 251 | 0 | 0 | 0 | 0 | f80820afc044104e4538d2220dcdd654cd49afbf3ff4b203a18024b515446949 |
 | 2026-12-09T20:57:14Z | 3548 | 251 | 0 | 0 | 0 | 0 | f7d096c4f7b602cb6d6b9fb6a6c6c5d6fcdafa4251d2323c1b87f73751db0823 |
+| 2026-12-11T03:26:53Z | 3551 | 251 | 3 | 0 | 0 | 0 | e8a172bc9ede2aec17b2d6358bc85d10420a9c002d6b979ed49f295972310168 |
 
 ## Candidate observations
 
@@ -1651,7 +1652,7 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 **UNRESOLVED**
 - Reason for source change is not established.
 
-### Kyra Juliana Lazzar — Sooke (Councillor)
+### Brian James McHattie — Sooke (Councillor)
 
 Pattern: NAME_CORRECTION; observed 2026-10-09T16:12:50Z
 
@@ -1670,7 +1671,7 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 **UNRESOLVED**
 - Reason for source change is not established.
 
-### Brian James McHattie — Sooke (Councillor)
+### Kyra Juliana Lazzar — Sooke (Councillor)
 
 Pattern: NAME_CORRECTION; observed 2026-10-09T16:12:50Z
 
@@ -19028,6 +19029,69 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 **UNRESOLVED**
 - Reason for source change is not established.
 
+### Earl Almeida — Powell River (Councillor)
+
+Pattern: PRESENT → ABSENT → PRESENT; observed 2026-12-11T03:26:53Z
+
+**FACTS**
+
+- Elections BC revision at 2026-12-11T03:26:53Z: RESTORED_AFTER_ABSENCE.
+- Absent approximately 822.54 hours between observed revisions.
+- Return comparison: IDENTICAL_RETURN.
+
+Local source comparison: UNKNOWN
+Public explanation: NO PUBLIC EXPLANATION FOUND
+
+**PROCESS-OF-ELIMINATION CLUES (INFERENCE)**
+
+- SUPPORTS: Temporary record/publishing issue — Returned source fields were identical.
+- SUPPORTS: Batch update — MULTI_JURISDICTION_BATCH
+
+**UNRESOLVED**
+- Reason for source change is not established.
+
+### Andy Morel — Rossland (Councillor)
+
+Pattern: PRESENT → ABSENT → PRESENT; observed 2026-12-11T03:26:53Z
+
+**FACTS**
+
+- Elections BC revision at 2026-12-11T03:26:53Z: RESTORED_AFTER_ABSENCE.
+- Absent approximately 364.91 hours between observed revisions.
+- Return comparison: IDENTICAL_RETURN.
+
+Local source comparison: UNKNOWN
+Public explanation: NO PUBLIC EXPLANATION FOUND
+
+**PROCESS-OF-ELIMINATION CLUES (INFERENCE)**
+
+- SUPPORTS: Temporary record/publishing issue — Returned source fields were identical.
+- SUPPORTS: Batch update — MULTI_JURISDICTION_BATCH
+
+**UNRESOLVED**
+- Reason for source change is not established.
+
+### Jeff Field — Vancouver Island North School District (Board of Education Trustee)
+
+Pattern: PRESENT → ABSENT → PRESENT; observed 2026-12-11T03:26:53Z
+
+**FACTS**
+
+- Elections BC revision at 2026-12-11T03:26:53Z: RESTORED_AFTER_ABSENCE.
+- Absent approximately 729.61 hours between observed revisions.
+- Return comparison: IDENTICAL_RETURN.
+
+Local source comparison: UNKNOWN
+Public explanation: NO PUBLIC EXPLANATION FOUND
+
+**PROCESS-OF-ELIMINATION CLUES (INFERENCE)**
+
+- SUPPORTS: Temporary record/publishing issue — Returned source fields were identical.
+- SUPPORTS: Batch update — MULTI_JURISDICTION_BATCH
+
+**UNRESOLVED**
+- Reason for source change is not established.
+
 ## Jurisdiction changes (raw counts)
 
 | Jurisdiction | Changes | Updates | Candidates affected |
@@ -19063,12 +19127,12 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 | Merritt | 14 | 2 | 7 |
 | New Westminster | 14 | 2 | 7 |
 | New Westminster School District | 14 | 2 | 7 |
+| Rossland | 14 | 4 | 6 |
 | Smithers | 14 | 2 | 7 |
 | Spallumcheen | 14 | 2 | 7 |
 | Tofino | 14 | 2 | 7 |
 | Trail | 14 | 3 | 7 |
 | Campbell River School District | 13 | 3 | 8 |
-| Rossland | 13 | 3 | 6 |
 | Telkwa | 13 | 4 | 6 |
 | Vancouver | 13 | 6 | 11 |
 | Vanderhoof | 13 | 3 | 7 |
@@ -19124,6 +19188,7 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 | Esquimalt | 3 | 3 | 2 |
 | McBride | 3 | 3 | 2 |
 | Nelson | 3 | 3 | 3 |
+| Powell River | 3 | 3 | 2 |
 | Stikine School District | 3 | 2 | 3 |
 | Vancouver School District | 3 | 3 | 3 |
 | Vernon School District | 3 | 2 | 2 |
@@ -19143,13 +19208,13 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 | Okanagan Falls, District of | 2 | 1 | 2 |
 | Osoyoos | 2 | 2 | 1 |
 | Parksville | 2 | 2 | 1 |
-| Powell River | 2 | 2 | 2 |
 | Prince Rupert | 2 | 2 | 1 |
 | Princeton | 2 | 2 | 1 |
 | Qualicum Beach | 2 | 2 | 1 |
 | Rocky Mountain School District | 2 | 2 | 1 |
 | Sidney | 2 | 1 | 2 |
 | Stewart | 2 | 2 | 1 |
+| Vancouver Island North School District | 2 | 2 | 1 |
 | Warfield | 2 | 2 | 1 |
 | West Vancouver | 2 | 2 | 2 |
 | qathet Regional District | 2 | 1 | 2 |
@@ -19197,4 +19262,3 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 | Surrey School District | 1 | 1 | 1 |
 | Taylor | 1 | 1 | 1 |
 | Thompson-Nicola Regional District | 1 | 1 | 1 |
-| Vancouver Island North School District | 1 | 1 | 1 |
