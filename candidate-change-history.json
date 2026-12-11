@@ -10331,5 +10331,30 @@
     "removed": [],
     "statusChanges": [],
     "modified": []
+  },
+  {
+    "observedAtUtc": "2026-12-11T20:52:30Z",
+    "sourceUrl": "https://elections.bc.ca/docs/lecfa/Registered-Candidates-LEGE-2026-10-17.pdf",
+    "sourceChanged": true,
+    "sourceSha256": "8268a494c4fd8a06a8c6eb17524ea28355981d6d0e0239b61c415fc97c5ceadb",
+    "previousSourceSha256": "e8a172bc9ede2aec17b2d6358bc85d10420a9c002d6b979ed49f295972310168",
+    "pageCount": 198,
+    "jurisdictionCount": 251,
+    "previousCandidateCount": 3551,
+    "candidateCount": 3552,
+    "netCandidateDelta": 1,
+    "added": [
+      {
+        "jurisdiction": "Capital Regional District",
+        "office": "Local Community Commissioner",
+        "candidate": "Earl Rook",
+        "affiliation": "",
+        "financialAgent": "Earl Rook",
+        "sourcePage": 18
+      }
+    ],
+    "removed": [],
+    "statusChanges": [],
+    "modified": []
   }
 ]

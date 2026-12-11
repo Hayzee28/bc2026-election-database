@@ -1,6 +1,6 @@
 # Candidate change observations
 
-Generated from 69 observed/reconstructed source revisions. Times are UTC.
+Generated from 70 observed/reconstructed source revisions. Times are UTC.
 Historical Git backfill is marked reconstructed; missing earlier source states are unknown.
 
 ## Snapshot history
@@ -76,6 +76,7 @@ Historical Git backfill is marked reconstructed; missing earlier source states a
 | 2026-12-08T20:26:24Z | 3548 | 251 | 0 | 0 | 0 | 0 | f80820afc044104e4538d2220dcdd654cd49afbf3ff4b203a18024b515446949 |
 | 2026-12-09T20:57:14Z | 3548 | 251 | 0 | 0 | 0 | 0 | f7d096c4f7b602cb6d6b9fb6a6c6c5d6fcdafa4251d2323c1b87f73751db0823 |
 | 2026-12-11T03:26:53Z | 3551 | 251 | 3 | 0 | 0 | 0 | e8a172bc9ede2aec17b2d6358bc85d10420a9c002d6b979ed49f295972310168 |
+| 2026-12-11T20:52:30Z | 3552 | 251 | 1 | 0 | 0 | 0 | 8268a494c4fd8a06a8c6eb17524ea28355981d6d0e0239b61c415fc97c5ceadb |
 
 ## Candidate observations
 
@@ -1652,7 +1653,7 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 **UNRESOLVED**
 - Reason for source change is not established.
 
-### Kyra Juliana Lazzar — Sooke (Councillor)
+### Brian James McHattie — Sooke (Councillor)
 
 Pattern: NAME_CORRECTION; observed 2026-10-09T16:12:50Z
 
@@ -1671,7 +1672,7 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 **UNRESOLVED**
 - Reason for source change is not established.
 
-### Brian James McHattie — Sooke (Councillor)
+### Kyra Juliana Lazzar — Sooke (Councillor)
 
 Pattern: NAME_CORRECTION; observed 2026-10-09T16:12:50Z
 
@@ -19092,6 +19093,26 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 **UNRESOLVED**
 - Reason for source change is not established.
 
+### Earl Rook — Capital Regional District (Local Community Commissioner)
+
+Pattern: PRESENT → ABSENT → PRESENT; observed 2026-12-11T20:52:30Z
+
+**FACTS**
+
+- Elections BC revision at 2026-12-11T20:52:30Z: RESTORED_AFTER_ABSENCE.
+- Absent approximately 747.04 hours between observed revisions.
+- Return comparison: IDENTICAL_RETURN.
+
+Local source comparison: UNKNOWN
+Public explanation: NO PUBLIC EXPLANATION FOUND
+
+**PROCESS-OF-ELIMINATION CLUES (INFERENCE)**
+
+- SUPPORTS: Temporary record/publishing issue — Returned source fields were identical.
+
+**UNRESOLVED**
+- Reason for source change is not established.
+
 ## Jurisdiction changes (raw counts)
 
 | Jurisdiction | Changes | Updates | Candidates affected |
@@ -19183,6 +19204,7 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 | Strathcona Regional District | 4 | 2 | 2 |
 | Whistler | 4 | 3 | 2 |
 | Campbell River | 3 | 2 | 2 |
+| Capital Regional District | 3 | 3 | 2 |
 | Columbia Shuswap Regional District | 3 | 2 | 3 |
 | Cowichan Valley Regional District | 3 | 3 | 2 |
 | Esquimalt | 3 | 3 | 2 |
@@ -19196,7 +19218,6 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 | Anmore | 2 | 1 | 2 |
 | Bulkley Valley School District | 2 | 1 | 2 |
 | Burns Lake | 2 | 1 | 2 |
-| Capital Regional District | 2 | 2 | 2 |
 | Castlegar | 2 | 2 | 1 |
 | Central Okanagan School District | 2 | 2 | 2 |
 | Comox | 2 | 1 | 1 |
