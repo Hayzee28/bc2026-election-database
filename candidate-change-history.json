@@ -10452,5 +10452,30 @@
     "removed": [],
     "statusChanges": [],
     "modified": []
+  },
+  {
+    "observedAtUtc": "2026-12-19T18:25:24Z",
+    "sourceUrl": "https://elections.bc.ca/docs/lecfa/Registered-Candidates-LEGE-2026-10-17.pdf",
+    "sourceChanged": true,
+    "sourceSha256": "a9845c28c17361df994758e1ed526093ec8e1916eb1e6d2bd059c283041f20fd",
+    "previousSourceSha256": "6c9052b2cde1e15a3af09ce2800adccf5f1f7788a0cedfc165e089fb584112f8",
+    "pageCount": 198,
+    "jurisdictionCount": 251,
+    "previousCandidateCount": 3552,
+    "candidateCount": 3551,
+    "netCandidateDelta": -1,
+    "added": [],
+    "removed": [
+      {
+        "jurisdiction": "Armstrong",
+        "office": "Councillor",
+        "candidate": "Paul Britton",
+        "affiliation": "",
+        "financialAgent": "Paul Britton",
+        "sourcePage": 6
+      }
+    ],
+    "statusChanges": [],
+    "modified": []
   }
 ]

@@ -34573,6 +34573,32 @@
       "unresolved": [
         "Reason for source change is not established."
       ]
+    },
+    {
+      "atUtc": "2026-12-19T18:25:24Z",
+      "revision": 76,
+      "candidateId": "armstrong|councillor|paul britton",
+      "candidate": "Paul Britton",
+      "jurisdiction": "Armstrong",
+      "office": "Councillor",
+      "type": "REMOVED",
+      "pattern": "REMOVED",
+      "localSourceDuringAbsence": "UNKNOWN",
+      "publicExplanation": "NO PUBLIC EXPLANATION FOUND",
+      "batchTypes": [],
+      "facts": [
+        "Elections BC revision at 2026-12-19T18:25:24Z: REMOVED."
+      ],
+      "clues": [
+        {
+          "indicator": "Cause of change",
+          "direction": "UNKNOWN",
+          "basis": "Observed source revisions do not explain why."
+        }
+      ],
+      "unresolved": [
+        "Reason for source change is not established."
+      ]
     }
   ],
   "batches": [
@@ -47826,7 +47852,8 @@
       "2026-11-19T21": 1,
       "2026-11-25T22": 1,
       "2026-12-11T03": 3,
-      "2026-12-11T20": 1
+      "2026-12-11T20": 1,
+      "2026-12-19T18": 1
     },
     "changesPerDayUtc": {
       "2026-09-22": 20,
@@ -47865,7 +47892,8 @@
       "2026-11-17": 1,
       "2026-11-19": 1,
       "2026-11-25": 1,
-      "2026-12-11": 4
+      "2026-12-11": 4,
+      "2026-12-19": 1
     },
     "revisions": [
       {
@@ -48797,6 +48825,15 @@
         "candidateChanges": 0,
         "jurisdictionsAffected": 0,
         "jurisdictions": []
+      },
+      {
+        "atUtc": "2026-12-19T18:25:24Z",
+        "sourceHash": "a9845c28c17361df994758e1ed526093ec8e1916eb1e6d2bd059c283041f20fd",
+        "candidateChanges": 1,
+        "jurisdictionsAffected": 1,
+        "jurisdictions": [
+          "Armstrong"
+        ]
       }
     ],
     "milestones": [
