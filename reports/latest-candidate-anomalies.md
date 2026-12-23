@@ -1,6 +1,6 @@
 # Candidate change observations
 
-Generated from 79 observed/reconstructed source revisions. Times are UTC.
+Generated from 80 observed/reconstructed source revisions. Times are UTC.
 Historical Git backfill is marked reconstructed; missing earlier source states are unknown.
 
 ## Snapshot history
@@ -86,6 +86,7 @@ Historical Git backfill is marked reconstructed; missing earlier source states a
 | 2026-12-19T18:25:24Z | 3551 | 251 | 0 | 1 | 0 | 0 | a9845c28c17361df994758e1ed526093ec8e1916eb1e6d2bd059c283041f20fd |
 | 2026-12-21T18:57:04Z | 3551 | 251 | 0 | 0 | 0 | 0 | 2e342861f5fb46fe581424f97c1c4d139145790f7d2eb7047f49577f3205a704 |
 | 2026-12-22T16:45:38Z | 3551 | 251 | 0 | 0 | 0 | 0 | deea061e2f32de30b5b23c9e934f32a1bbf2e7af7ec07ff92fcd0c5aac933b49 |
+| 2026-12-23T17:16:24Z | 3551 | 251 | 0 | 0 | 0 | 0 | 70bc634ed7d488443592dcecbe8ad0bc08dfd5ef7c10324e58090234068b8bb0 |
 
 ## Candidate observations
 

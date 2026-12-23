@@ -10509,5 +10509,21 @@
     "removed": [],
     "statusChanges": [],
     "modified": []
+  },
+  {
+    "observedAtUtc": "2026-12-23T17:16:24Z",
+    "sourceUrl": "https://elections.bc.ca/docs/lecfa/Registered-Candidates-LEGE-2026-10-17.pdf",
+    "sourceChanged": true,
+    "sourceSha256": "70bc634ed7d488443592dcecbe8ad0bc08dfd5ef7c10324e58090234068b8bb0",
+    "previousSourceSha256": "deea061e2f32de30b5b23c9e934f32a1bbf2e7af7ec07ff92fcd0c5aac933b49",
+    "pageCount": 198,
+    "jurisdictionCount": 251,
+    "previousCandidateCount": 3551,
+    "candidateCount": 3551,
+    "netCandidateDelta": 0,
+    "added": [],
+    "removed": [],
+    "statusChanges": [],
+    "modified": []
   }
 ]
