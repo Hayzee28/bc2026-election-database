@@ -10525,5 +10525,30 @@
     "removed": [],
     "statusChanges": [],
     "modified": []
+  },
+  {
+    "observedAtUtc": "2026-12-24T17:44:24Z",
+    "sourceUrl": "https://elections.bc.ca/docs/lecfa/Registered-Candidates-LEGE-2026-10-17.pdf",
+    "sourceChanged": true,
+    "sourceSha256": "7350f69e226339655ca889888765e642cd44b3ad98eb2e70b72c7b6004f7a6b3",
+    "previousSourceSha256": "70bc634ed7d488443592dcecbe8ad0bc08dfd5ef7c10324e58090234068b8bb0",
+    "pageCount": 198,
+    "jurisdictionCount": 251,
+    "previousCandidateCount": 3551,
+    "candidateCount": 3550,
+    "netCandidateDelta": -1,
+    "added": [],
+    "removed": [
+      {
+        "jurisdiction": "Cowichan Valley School District",
+        "office": "Board of Education Trustee",
+        "candidate": "David Bellis",
+        "affiliation": "",
+        "financialAgent": "David Bellis",
+        "sourcePage": 39
+      }
+    ],
+    "statusChanges": [],
+    "modified": []
   }
 ]

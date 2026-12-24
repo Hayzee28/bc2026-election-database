@@ -1,6 +1,6 @@
 # Candidate change observations
 
-Generated from 80 observed/reconstructed source revisions. Times are UTC.
+Generated from 81 observed/reconstructed source revisions. Times are UTC.
 Historical Git backfill is marked reconstructed; missing earlier source states are unknown.
 
 ## Snapshot history
@@ -87,6 +87,7 @@ Historical Git backfill is marked reconstructed; missing earlier source states a
 | 2026-12-21T18:57:04Z | 3551 | 251 | 0 | 0 | 0 | 0 | 2e342861f5fb46fe581424f97c1c4d139145790f7d2eb7047f49577f3205a704 |
 | 2026-12-22T16:45:38Z | 3551 | 251 | 0 | 0 | 0 | 0 | deea061e2f32de30b5b23c9e934f32a1bbf2e7af7ec07ff92fcd0c5aac933b49 |
 | 2026-12-23T17:16:24Z | 3551 | 251 | 0 | 0 | 0 | 0 | 70bc634ed7d488443592dcecbe8ad0bc08dfd5ef7c10324e58090234068b8bb0 |
+| 2026-12-24T17:44:24Z | 3550 | 251 | 0 | 1 | 0 | 0 | 7350f69e226339655ca889888765e642cd44b3ad98eb2e70b72c7b6004f7a6b3 |
 
 ## Candidate observations
 
@@ -1663,7 +1664,7 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 **UNRESOLVED**
 - Reason for source change is not established.
 
-### Brian James McHattie — Sooke (Councillor)
+### Kyra Juliana Lazzar — Sooke (Councillor)
 
 Pattern: NAME_CORRECTION; observed 2026-10-09T16:12:50Z
 
@@ -1682,7 +1683,7 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 **UNRESOLVED**
 - Reason for source change is not established.
 
-### Kyra Juliana Lazzar — Sooke (Councillor)
+### Brian James McHattie — Sooke (Councillor)
 
 Pattern: NAME_CORRECTION; observed 2026-10-09T16:12:50Z
 
@@ -19141,6 +19142,24 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 **UNRESOLVED**
 - Reason for source change is not established.
 
+### David Bellis — Cowichan Valley School District (Board of Education Trustee)
+
+Pattern: REMOVED; observed 2026-12-24T17:44:24Z
+
+**FACTS**
+
+- Elections BC revision at 2026-12-24T17:44:24Z: REMOVED.
+
+Local source comparison: UNKNOWN
+Public explanation: NO PUBLIC EXPLANATION FOUND
+
+**PROCESS-OF-ELIMINATION CLUES (INFERENCE)**
+
+- UNKNOWN: Cause of change — Observed source revisions do not explain why.
+
+**UNRESOLVED**
+- Reason for source change is not established.
+
 ## Jurisdiction changes (raw counts)
 
 | Jurisdiction | Changes | Updates | Candidates affected |
@@ -19277,6 +19296,7 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 | Coldstream | 1 | 1 | 1 |
 | Conseil Scolaire Francophone School District | 1 | 1 | 1 |
 | Courtenay | 1 | 1 | 1 |
+| Cowichan Valley School District | 1 | 1 | 1 |
 | Cultus Lake Park Board | 1 | 1 | 1 |
 | Fort Nelson School District | 1 | 1 | 1 |
 | Fraser Lake | 1 | 1 | 1 |
