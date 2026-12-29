@@ -1,6 +1,6 @@
 # Candidate change observations
 
-Generated from 84 observed/reconstructed source revisions. Times are UTC.
+Generated from 85 observed/reconstructed source revisions. Times are UTC.
 Historical Git backfill is marked reconstructed; missing earlier source states are unknown.
 
 ## Snapshot history
@@ -91,6 +91,7 @@ Historical Git backfill is marked reconstructed; missing earlier source states a
 | 2026-12-25T17:45:14Z | 3550 | 251 | 0 | 0 | 0 | 0 | 4e4e8f6c150c1b4118da11d521ecf5d5a5f4e3b72cbaa465551a3a33a7373f38 |
 | 2026-12-26T16:24:49Z | 3550 | 251 | 0 | 0 | 0 | 0 | 56e8d82d95ff29d2bcd73aa74982e9d9927422d4b018e36d37d3c2d68bc6c2f0 |
 | 2026-12-28T17:49:27Z | 3550 | 251 | 0 | 0 | 0 | 0 | 1bf9cea58fdf96d20c57fbfa7ce3db30be55f4bdf227a89085fb41a2e0210287 |
+| 2026-12-29T17:59:59Z | 3550 | 251 | 0 | 0 | 0 | 0 | 31ca6ffc0f078829e30d83e40d4a363f4d3c3b2b9f71903a82f2733cca8e4e68 |
 
 ## Candidate observations
 
@@ -1667,7 +1668,7 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 **UNRESOLVED**
 - Reason for source change is not established.
 
-### Brian James McHattie — Sooke (Councillor)
+### Kyra Juliana Lazzar — Sooke (Councillor)
 
 Pattern: NAME_CORRECTION; observed 2026-10-09T16:12:50Z
 
@@ -1686,7 +1687,7 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 **UNRESOLVED**
 - Reason for source change is not established.
 
-### Kyra Juliana Lazzar — Sooke (Councillor)
+### Brian James McHattie — Sooke (Councillor)
 
 Pattern: NAME_CORRECTION; observed 2026-10-09T16:12:50Z
 
