@@ -1,6 +1,6 @@
 # Candidate change observations
 
-Generated from 86 observed/reconstructed source revisions. Times are UTC.
+Generated from 87 observed/reconstructed source revisions. Times are UTC.
 Historical Git backfill is marked reconstructed; missing earlier source states are unknown.
 
 ## Snapshot history
@@ -93,6 +93,7 @@ Historical Git backfill is marked reconstructed; missing earlier source states a
 | 2026-12-28T17:49:27Z | 3550 | 251 | 0 | 0 | 0 | 0 | 1bf9cea58fdf96d20c57fbfa7ce3db30be55f4bdf227a89085fb41a2e0210287 |
 | 2026-12-29T17:59:59Z | 3550 | 251 | 0 | 0 | 0 | 0 | 31ca6ffc0f078829e30d83e40d4a363f4d3c3b2b9f71903a82f2733cca8e4e68 |
 | 2026-12-30T15:08:44Z | 3550 | 251 | 0 | 0 | 0 | 0 | 32c3b9c0559c910a27d96a874eca57442ac056ff8557bcdcfbb9537fb5cabb9a |
+| 2026-12-31T18:44:58Z | 3549 | 251 | 0 | 1 | 0 | 0 | 1663cca550e9d0e2cac26ab6eb8f8e8f563b958dd0786e4470c441b15258667c |
 
 ## Candidate observations
 
@@ -1669,7 +1670,7 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 **UNRESOLVED**
 - Reason for source change is not established.
 
-### Brian James McHattie — Sooke (Councillor)
+### Kyra Juliana Lazzar — Sooke (Councillor)
 
 Pattern: NAME_CORRECTION; observed 2026-10-09T16:12:50Z
 
@@ -1688,7 +1689,7 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 **UNRESOLVED**
 - Reason for source change is not established.
 
-### Kyra Juliana Lazzar — Sooke (Councillor)
+### Brian James McHattie — Sooke (Councillor)
 
 Pattern: NAME_CORRECTION; observed 2026-10-09T16:12:50Z
 
@@ -19165,6 +19166,24 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 **UNRESOLVED**
 - Reason for source change is not established.
 
+### Brent Bowker — Chilliwack (Councillor)
+
+Pattern: REMOVED; observed 2026-12-31T18:44:58Z
+
+**FACTS**
+
+- Elections BC revision at 2026-12-31T18:44:58Z: REMOVED.
+
+Local source comparison: UNKNOWN
+Public explanation: NO PUBLIC EXPLANATION FOUND
+
+**PROCESS-OF-ELIMINATION CLUES (INFERENCE)**
+
+- UNKNOWN: Cause of change — Observed source revisions do not explain why.
+
+**UNRESOLVED**
+- Reason for source change is not established.
+
 ## Jurisdiction changes (raw counts)
 
 | Jurisdiction | Changes | Updates | Candidates affected |
@@ -19272,6 +19291,7 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 | Burns Lake | 2 | 1 | 2 |
 | Castlegar | 2 | 2 | 1 |
 | Central Okanagan School District | 2 | 2 | 2 |
+| Chilliwack | 2 | 2 | 2 |
 | Comox | 2 | 1 | 1 |
 | Gibsons | 2 | 2 | 1 |
 | Highlands | 2 | 1 | 2 |
@@ -19297,7 +19317,6 @@ Public explanation: NO PUBLIC EXPLANATION FOUND
 | Burnaby | 1 | 1 | 1 |
 | Cariboo Regional District | 1 | 1 | 1 |
 | Central Saanich | 1 | 1 | 1 |
-| Chilliwack | 1 | 1 | 1 |
 | Coldstream | 1 | 1 | 1 |
 | Conseil Scolaire Francophone School District | 1 | 1 | 1 |
 | Courtenay | 1 | 1 | 1 |

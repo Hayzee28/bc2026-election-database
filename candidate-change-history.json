@@ -10630,5 +10630,30 @@
     "removed": [],
     "statusChanges": [],
     "modified": []
+  },
+  {
+    "observedAtUtc": "2026-12-31T18:44:58Z",
+    "sourceUrl": "https://elections.bc.ca/docs/lecfa/Registered-Candidates-LEGE-2026-10-17.pdf",
+    "sourceChanged": true,
+    "sourceSha256": "1663cca550e9d0e2cac26ab6eb8f8e8f563b958dd0786e4470c441b15258667c",
+    "previousSourceSha256": "32c3b9c0559c910a27d96a874eca57442ac056ff8557bcdcfbb9537fb5cabb9a",
+    "pageCount": 198,
+    "jurisdictionCount": 251,
+    "previousCandidateCount": 3550,
+    "candidateCount": 3549,
+    "netCandidateDelta": -1,
+    "added": [],
+    "removed": [
+      {
+        "jurisdiction": "Chilliwack",
+        "office": "Councillor",
+        "candidate": "Brent Bowker",
+        "affiliation": "",
+        "financialAgent": "Brent Bowker",
+        "sourcePage": 26
+      }
+    ],
+    "statusChanges": [],
+    "modified": []
   }
 ]
