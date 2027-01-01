@@ -48964,6 +48964,13 @@
         "jurisdictions": [
           "Chilliwack"
         ]
+      },
+      {
+        "atUtc": "2027-01-01T17:24:32Z",
+        "sourceHash": "2902e9735ee8e33807dc75c416d00bef056792b2c418ce5d9c7335b51fe8bc63",
+        "candidateChanges": 0,
+        "jurisdictionsAffected": 0,
+        "jurisdictions": []
       }
     ],
     "milestones": [
